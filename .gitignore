@@ -1,0 +1,8 @@
+# Local CAD/PCB generator scripts (keep repo clean with ready-to-fab deliverables)
+scripts/
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

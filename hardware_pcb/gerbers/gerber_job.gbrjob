@@ -1,0 +1,13 @@
+{
+  "Header": {
+    "Comment": "All values are metric (mm) - ESP32-WROOM-32U (38-Pin) Ozdisan OBD-II Carrier PCB (ATTEND 226A-1202)",
+    "GenerationSoftware": { "Application": "ESP32_Ozdisan_PCB_CAD", "Version": "2.1.0" },
+    "Part": "Single"
+  },
+  "Overall": {
+    "BoardThickness": 1.60,
+    "LayerNumber": 2,
+    "Name": { "ProjectId": "ESP32_WROOM32U_OBD_Ozdisan_v2.1.0" },
+    "Size": { "X": 74.00, "Y": 50.00 }
+  }
+}
