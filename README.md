@@ -1,4 +1,4 @@
-# ESP32-WROOM-32U Dual-CAN + K-Line + VBATT Direct-OBD Hardware & PETG Enclosure (`v2.1.0`)
+# ESP32-WROOM-32U Dual-CAN + K-Line + VBATT Direct-OBD Hardware & PETG Enclosure (`Prototype — v2.1.0`)
 
 <div align="center">
 
@@ -8,6 +8,7 @@
 **Lead Systems Engineer:** [Ayem Kaan Yildirim — Automotive Systems & Energy Storage Engineer](https://kaanyildirim.com/)  
 **`ATTEND 226A-1202` R/A OBD-II Plug · `38-Pin ESP32-WROOM-32U` (`IPEX`) · Dual-CAN (`TWAI` + `MCP2515`) · `E-L9637D` K-Line · L-Line · `VBATT` · `TPS54302` Buck**
 
+[![Status](https://img.shields.io/badge/Status-Prototype%20(Unbuilt)-yellow.svg)](#)
 [![Release](https://img.shields.io/badge/Release-v2.1.0-blue.svg)](https://github.com/AyemKaan/esp32-dual-can-j2534/releases)
 [![Hardware](https://img.shields.io/badge/Hardware-ESP32--WROOM--32U%20(38--Pin)-orange.svg)](#2-esp32-wroom-32u-38-pin-header--obd-ii-pinout)
 [![Custom PCB](https://img.shields.io/badge/Custom%20PCB-74.00%C3%9750.00%20mm%20Gerbers-10b981.svg)](#3-2-layer-custom-pcb-7400--5000--160-mm)
@@ -18,9 +19,10 @@
 
 ---
 
-> [!IMPORTANT]
-> **HARDWARE & PROTOCOL SCOPE NOTICE (`v2.1.0` — Hardware Release)**
-> - **This repository currently publishes the verified hardware package** (schematic, 2-layer DRC-verified Gerber ZIP, Pick-and-Place CPL, full BOM with in-stock distributor part numbers, and support-free 3D printable PETG enclosure STLs / `.3mf` plate). Companion ESP32 firmware (`Bluetooth Classic SPP` / `BLE` / `Wi-Fi` / `USB`) is planned separately.
+> [!WARNING]
+> **PROTOTYPE — NOT YET FABRICATED OR PHYSICALLY TESTED (`v2.1.0`)**
+> - **Build Status:** This hardware design is an **unbuilt prototype**. Both the 2-layer PCB and 3D printable PETG enclosure have passed automated **mathematical copper DRC** (`≥ 0.20 mm` clearance, `71/71` nets connected) and **3D boolean collision checks** (`7/7` zero-collision, `3/3` watertight STLs), **but have NOT yet been physically fabricated, assembled, bench-tested, or vehicle-tested.** Companion ESP32 firmware (`Bluetooth Classic SPP` / `BLE` / `Wi-Fi` / `USB`) is not yet published.
+> - **Before Ordering or Connecting:** Independently inspect the Gerbers and physical connector/module footprints (`ATTEND 226A-1202` and your exact 38-pin `ESP32-WROOM-32U` board), perform unpowered multimeter continuity/resistance checks, and verify `+12V → ~4.85V` on the bench **before** plugging into a vehicle.
 > - **Supported Physical Layers:** **HS-CAN** (`CAN 2.0B`, up to `1 Mbps`, OBD Pins `6/14`, internal `TWAI` + `SN65HVD230DR`), **MS-CAN** (`CAN 2.0B`, default `125 kbps`, OBD Pins `3/11`, `MCP2515T-I/SO` + `SN65HVD230DR`), **K-Line** (`ISO 9141-2 / ISO 14230 KWP2000`, OBD Pin `7`, `E-L9637D013TR` at `3.3V` logic), optional **L-Line** wake-up (OBD Pin `15`, `2N7002,215` open-drain), and protected **`VBATT`** sensing (`100k/22k 1%` + `10 nF` + `BAT54SLT1G` → `IO34 / ADC1_CH6`, safe while Bluetooth/Wi-Fi is active).
 > - **External Antenna Required:** The **`ESP32-WROOM-32U`** module (`ESP32-D0WD`, Classic BT `v4.2 BR/EDR` + `BLE` + `Wi-Fi`) has **no onboard PCB antenna** and ships bare. Attach a **`2.4 GHz IPEX / U.FL`** adhesive copper/FPC antenna (e.g., `AH2G.303`) and mount it flat inside the top PETG lid.
 > - **Out-of-Scope Physical Layers:** **`CAN-FD`**, **`DoIP / Ethernet`**, GM single-wire **`SW-CAN (Pin 1)`**, and legacy US **`J1850 PWM/VPW`** are **not** supported. For hardware `CAN-FD` and full Windows J2534-1/2 DLL suite, see [`AyemKaan/teensy4-dual-can-j2534`](https://github.com/AyemKaan/teensy4-dual-can-j2534).
